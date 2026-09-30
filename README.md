@@ -13,7 +13,9 @@ Musician and Programmer
 * [BONUS WEEKEND DLC](https://gamebanana.com/mods/563609)
     * Programmer 
 * [QT: Rewired](https://github.com/RewiredCrew)
-    * Senior Developer, Gameplay Designer 
+    * Senior Developer, Gameplay Designer
+* [FNF: CG5 Edition](https://gamebanana.com/mods/44227)
+    * Programming Help, Spectator 
 * [Friday Night Funkin'](https://github.com/FunkinCrew/Funkin/pulls?q=is%3Apr+author%3Arequazar)
     * Various Open-Source Contributions
 * Cug Studios (currently Private)
