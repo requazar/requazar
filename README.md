@@ -15,9 +15,11 @@ Musician and Programmer
 * [QT: Rewired](https://github.com/RewiredCrew)
     * Senior Developer, Gameplay Designer
 * [FNF: CG5 Edition](https://gamebanana.com/mods/44227)
-    * Programming Help, Spectator 
+    * Programming Help, Spectator
+* [Blake Expanion](https://gamebanana.com/mods/660113)
+    * Programmer, Producer  
 * [Friday Night Funkin'](https://github.com/FunkinCrew/Funkin/pulls?q=is%3Apr+author%3Arequazar)
-    * Various Open-Source Contributions
+    * Various Open-Source Contributions 
 * Cug Studios (currently Private)
     * Cug Engine - a game engine written in Haxe, for Haxe.
     * Cugssembly - a scripting language for Haxe that compiles to bytecode for blazin' fast runtime scripts.
