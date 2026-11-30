@@ -14,6 +14,8 @@ Musician and Programmer
     * Programmer 
 * [QT: Rewired](https://github.com/RewiredCrew)
     * Senior Developer, Gameplay Designer
+* [DOYLIAH Modpack](https://gamebanana.com/mods/546091)
+    * QA Testing
 * [FNF: CG5 Edition](https://gamebanana.com/mods/44227)
     * Programming Help, Spectator
 * [Blake Expanion](https://gamebanana.com/mods/660113)
